@@ -1,1 +1,1 @@
-# proiectare-software
+#PROIECTARE SOFTWARE 
